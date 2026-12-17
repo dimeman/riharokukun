@@ -1,0 +1,12 @@
+.venv/
+build/
+dist/
+bin/ffmpeg/
+__pycache__/
+*.pyc
+*.pyo
+*.spec
+*.egg-info/
+.pytest_cache/
+Thumbs.db
+.DS_Store

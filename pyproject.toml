@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "riharokukun"
+version = "0.2.0"
+description = "練習録音の演奏区間を自動カットし、チャプター付き動画を作成するGUIアプリ（りはろく君）"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = [
+  "pillow",
+  "tkinterdnd2",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
